@@ -8,7 +8,7 @@
     "library": 1
   },
   "createdAt": 1790686085897,
-  "lastSaved": 1798195862923,
+  "lastSaved": 1798226841307,
   "theme": {
     "id": "b6f24ab0-f726-4203-a81d-243ba6b1a8ae",
     "type": "theme",
@@ -34,12 +34,10 @@
     "colorWhite": "#ffffff",
     "bgImages": [
       "images/img-28da9306486e8e60.webp",
-      "images/img-0dc92e0472dde612.jpg",
-      "images/img-612c9e12e43307db.jpg",
       "images/img-612c9e12e43307db.jpg"
     ],
     "bgFocusX": 73,
-    "bgInterval": 10,
+    "bgInterval": 30,
     "fishVisible": true,
     "fishCount": 25,
     "fishImages": [
@@ -190,7 +188,7 @@
               "linkText": "Learn more"
             },
             {
-              "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM0M2U5N2IiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzOGY5ZDciLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgZmlsbD0idXJsKCNnKSIvPjwvc3ZnPg==",
+              "img": "images/img-1d71ce1ee0790fed.png",
               "title": "Fabric Pattern Designer",
               "desc": "A computer app for designing patterns for the special fabric our local people make and wear.",
               "linkUrl": "",
@@ -277,10 +275,10 @@
           "overlayBlur": 8,
           "items": [
             {
-              "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmMDkzZmIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmNTU3NmMiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgZmlsbD0idXJsKCNnKSIvPjwvc3ZnPg==",
+              "img": "images/img-51b6a2d11e05d07c.png",
               "title": "Fenn Drop",
               "desc": "Share files between any devices that have a browser. Scan a QR code and you're in. It works on phones, laptops and anything else, many people can use it at once, and you can chat on your local network too. There is also an internet mode for sending files far away. If a device has a browser and can download files, it works.",
-              "linkUrl": "",
+              "linkUrl": "https://drive.google.com/file/d/1xkWiiSRzau6vhtrXnylxp6A1rpTP38Bc/view?usp=sharing",
               "linkText": "Open Fenn Drop"
             },
             {
@@ -299,7 +297,7 @@
               "openNewTab": true
             },
             {
-              "img": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNjAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmYTcwOWEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZWUxNDAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjYwMCIgZmlsbD0idXJsKCNnKSIvPjwvc3ZnPg==",
+              "img": "images/img-1d71ce1ee0790fed.png",
               "title": "Frostbell Hollow",
               "desc": "A snowball fight game in a cosy snowy village. Make snowballs, watch the wind, duck behind the snow and knock everyone down before time runs out. Every level gets harder. A game I built for fun.",
               "linkUrl": "custom/project-1/Frostbell Hollow.html",
@@ -339,7 +337,10 @@
   "github": {
     "owner": "monilaila",
     "repo": "Rahat",
-    "branch": "main"
+    "branch": "main",
+    "lastSyncStatus": "success",
+    "syncedAt": 1798198161452,
+    "syncedFingerprint": "1e4aoxj_76354"
   },
   "aiIdea": ""
 }
