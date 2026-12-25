@@ -4,6 +4,8 @@ A static website exported from Rahat Site Builder. No server, no build step — 
 
 ## Pages
 - `index.html` — Home
+- `project.html` — Project
+- `custom/project-1/Frostbell Hollow.html` — project-1 (custom-coded page, no nav/theme)
 
 ## Hosting on GitHub Pages
 This is a plain static site, so GitHub Pages works with no extra setup: commit this folder to a repo, enable Pages in the repo's Settings → Pages, and point it at the branch/folder containing these files. There is no build/CI step required.
@@ -18,7 +20,7 @@ Three colors drive the whole site's look, set in Theme → Brand Colors:
 
 | Role | Current value | Used for |
 |---|---|---|
-| Primary | `#ffb347` | Accents only — selection states, one CTA, a drop-cap. Not a default text color. |
+| Primary | `#ffffff` | Accents only — selection states, one CTA, a drop-cap. Not a default text color. |
 | Warning | `#e07a7a` | Errors, required-field markers, destructive actions only. |
 | Base (white) | `#ffffff` | The default color for nearly all text on the site — headings, body copy, labels. |
 
